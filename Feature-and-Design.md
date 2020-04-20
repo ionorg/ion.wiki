@@ -17,55 +17,11 @@
 
 </details>
 
-## Service Side
-<details>
-  <summary>Distributed System</summary>
+## Platform Compatibility
+| Codec | Android | iOS | Chrome | Firefox |
+| :-------------: | :-------------:| :-----: | :-----: | :-----: |
+| H264+OPUS | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
+| VP8+OPUS | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
+| VP9+OPUS | [WIP] | [WIP] | [WIP] | [WIP] |
 
-  - [x] Service Registration and Discovery - ETCD
-  - [x] Auto Scale
-    - [x] Docker
-    - [x] K8S - *WIP*
-  - [x] MQ - NATS
-    - [x] RPC
-    - [x] Broadcast
-</details>
-<details>
-  <summary>Decoupling Nodes</summary>
-
-  - [x] BIZ - Signal and business logic server 
-  - [x] ISLB - Dispatch and control server
-  - [x] SFU - Selective Forward Unit
-  - [x] AVP - Audio and video process server - *WIP*
-</details>
-<details>
-  <summary>Popular Media Stack</summary>
-
-  - [x] SFU
-    - [x] Router
-    - [x] Plugin
-      - [x] JitterBuffer
-        - [x] Nack
-        - [x] PLI
-        - [x] Lite-REMB
-        - [x] Transport-CC(WIP)
-    - [x] Transport
-      - [x] WebRTCTransport
-      - [x] RTPTransport (over KCP)
-  - [x] AVP
-    - [x] Record Webm - *WIP*
-    - [x] OpenCV - *WIP*
-</details>
-<details>
-  <summary>High Performance</summary>
-
-  - [x] 1K Peers
-  - [x] Low latency < 500ms
-</details>
-<details>
-  <summary>Auto scale and Loadbalance</summary>
-  
-  - [x] Auto scale - *WIP*
-  - [x] Auto banlance - *WIP*
-  - [x] Relay logic - *WIP*
-</details>
 
