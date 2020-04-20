@@ -10,11 +10,9 @@ ps -ef|grep biz
 ```
 You can modify the code then
 ### Step 2:
-Rebuild the module, like:
-go build ./cmd/biz/main.go -o biz
-### Step 3:
-Run!
+Rebuild the module and run, like:
 ```
 ./scripts/bizStart.sh
 ```
+
 ## How to develop and debug client app
