@@ -1,10 +1,12 @@
 ## Goal
-We focus on all platform compatibility, this means:
-you can see and hear through those client
+We focus on many popular platforms compatibility
+You can see and hear through demos base on the platforms
 
-## Which platform
+## Platforms
 | Codec | Android | iOS | Chrome | Firefox |
 | :-------------: | :-------------:| :-----: | :-----: | :-----: |
-| H264 | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
-| VP8 | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
-| VP9 | [WIP] | [WIP] | [WIP] | [WIP] |
+| H264+OPUS | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
+| VP8+OPUS | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
+| VP9+OPUS | [WIP] | [WIP] | [WIP] | [WIP] |
+
+
