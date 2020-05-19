@@ -5,7 +5,7 @@
   - [x] Service Registration and Discovery - ETCD
   - [x] Auto Scale
     - [x] Docker
-    - [x] K8S - *WIP*
+    - [x] K8S - *TODO*
   - [x] MQ - NATS
     - [x] RPC
     - [x] Broadcast
@@ -16,7 +16,7 @@
   - [x] BIZ - Signal and business logic server 
   - [x] ISLB - Dispatch and control server
   - [x] SFU - Selective Forward Unit
-  - [x] AVP - Audio and video process server - *WIP*
+  - [x] AVP - Audio and video process server
 </details>
 <details>
   <summary>Popular Media Stack(click)</summary>
@@ -33,14 +33,14 @@
       - [x] WebRTCTransport
       - [x] RTPTransport (over KCP)
   - [x] AVP
-    - [x] Record Webm - *WIP*
+    - [x] Record Webm
     - [x] OpenCV - *WIP*
 </details>
 <details>
   <summary>High Performance(click)</summary>
 
-  - [x] 1K Peers
-  - [x] Low latency < 500ms
+  - [x] 1 Publisher: 1000 Subscribers (0.5Mbps-VP8&OPUS  0.5-core-CPU  400MB-Memory)
+  - [x] Low latency < 500ms 
 </details>
 <details>
   <summary>Auto scale and Loadbalance(click)</summary>
