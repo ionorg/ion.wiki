@@ -9,14 +9,18 @@
 
 <br />
 
-## Other useful links:
+## Roadmap
 
-https://github.com/pion/ion-sdk-js
+[Projects](https://github.com/pion/ion/projects/1)
 
-https://github.com/pion/ion-sdk-flutter
+## Maintainers
 
-https://github.com/pion/ion-app-js
+<a href="https://github.com/adwpc"><img width="60" height="60" src="https://github.com/adwpc.png?size=500"/></a><a href="https://github.com/cloudwebrtc"><img width="60" height="60" src="https://github.com/cloudwebrtc.png?size=500"/></a><a href="https://github.com/kangshaojun"><img width="60" height="60" src="https://github.com/kangshaojun.png?size=500"/></a><a href="https://github.com/tarrencev"><img width="60" height="60" src="https://github.com/tarrencev.png?size=500"/></a><a href="https://github.com/jbrady42"><img width="60" height="60" src="https://github.com/jbrady42.png?size=500"/></a>
 
-https://github.com/pion/ion-app-flutter
+## Contributors
 
-https://github.com/pion/ion-load-tool
+<a href="https://github.com/pion/ion/graphs/contributors"><img src="https://opencollective.com/pion-ion/contributors.svg?width=890&button=false" /></a>
+
+*Original Author: [adwpc](https://github.com/adwpc) [cloudwebrtc](https://github.com/cloudwebrtc)*
+
+*Community Hero: [Sean-Der](https://github.com/Sean-Der)*
