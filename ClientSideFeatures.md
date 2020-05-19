@@ -1,6 +1,4 @@
-
-<details>
-  <summary>Platform Support(click)</summary>
+## Platform SDK Support
 
   - [x] Android
     - [x] Flutter SDK
@@ -16,7 +14,10 @@
 
 </details>
 
-## Platform Compatibility
+## Endpoint to Endpoint Compatibility
+* this means: any endpoint can see each other
+* for example: iOS<--->Chrome
+
 | Codec | Android | iOS | Chrome | Firefox |
 | :-------------: | :-------------:| :-----: | :-----: | :-----: |
 | H264+OPUS | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
