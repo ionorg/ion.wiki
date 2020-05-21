@@ -23,7 +23,7 @@
         - [x] Nack
         - [x] PLI
         - [x] Lite-REMB
-        - [x] Transport-CC(WIP)
+        - [x] Transport-CC - *WIP*
     - [x] Transport
       - [x] WebRTCTransport
       - [x] RTPTransport (over KCP)
@@ -33,7 +33,7 @@
 
 ## High Performance
 
-  - [x] 1 Publisher: 1000 Subscribers (0.5Mbps-VP8&OPUS  0.5-core-CPU  400MB-Memory)
+  - [x] 1-3 Publisher: 1000+ Subscribers [StressTest](https://github.com/pion/ion/wiki/Stress-test)
   - [x] Low latency < 500ms 
 
 ## Auto scale and Loadbalance
