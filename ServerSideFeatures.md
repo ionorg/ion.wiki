@@ -33,7 +33,8 @@
 
 ## High Performance
 
-  - [x] 1-3 Publisher: 1000+ Subscribers [StressTest](https://github.com/pion/ion/wiki/Stress-test)
+  - [x] Live Mode: 1-3 Publisher: 1000+ Subscribers [StressTest](https://github.com/pion/ion/wiki/Stress-test)
+  - [x] Communication mode: 50 : 50 - *TODO*
   - [x] Low latency < 500ms 
 
 ## Auto scale and Loadbalance
