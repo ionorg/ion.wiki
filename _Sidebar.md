@@ -2,7 +2,7 @@
 1. [Architecture](Architecture)
 1. [Quick Start (Docker)](DockerDev)
 1. [Quick Start (Scripts)](QuickStartScripts)
-1. [Server Side](ServerSideFeatures)
+1. [Server Side]
     1. [Features](ServerSideFeatures)
     1. [Deploy]()
         1. [Nginx](DeployByNginx)
