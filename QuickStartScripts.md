@@ -1,17 +1,22 @@
-## First, install depends
 
-```
-# this will help you install:golang etcd redis nodejs nats, you can comment some line if you need.
-./scripts/installDeps.sh
-```
-## Make cert.pem and key.pem
-```
-./scripts/makeKey.sh
-```
-## Run all modules
+## Start all modules
 ```
 ./scripts/allStart.sh
-#you can see three process called biz|sfu|islb by ps:
-#ps -ef|grep ion
-
+```
+## Stop all modules
+```
+./scripts/allStop.sh
+```
+## Restart all modules
+```
+./scripts/allRestart.sh
+```
+## Invidial module scripts
+```
+./scripts/bizStart.sh
+./scripts/bizStop.sh
+./scripts/islbStart.sh
+./scripts/islbStop.sh
+./scripts/sfuStart.sh
+./scripts/sfuStop.sh
 ```
