@@ -2,16 +2,16 @@
 1. [Architecture](Architecture)
 1. [Quick Start (Docker)](DockerDev)
 1. [Quick Start (Scripts)](QuickStartScripts)
-1. [Server Side]
+1. Server Side
     1. [Features](ServerSideFeatures)
-    1. [Deploy]()
+    1. Deploy
         1. [Nginx](DeployByNginx)
-    1. [BIZ](BIZ)
-    1. [ISLB](ISLB)
-    1. [SFU](SFU)
-    1. [AVP](AVP)
+    1. [BIZ]
+    1. [ISLB]
+    1. [SFU]
+    1. [AVP]
     1. [LoadStressTool](https://github.com/pion/ion-load-tool)
-1. [Client Side](ClientSideFeatures)
+1. Client Side
     1. [Features](ClientSideFeatures)
     1. [SDK-JS](https://github.com/pion/ion-sdk-js)
     1. [SDK-Flutter](https://github.com/pion/ion-sdk-flutter)
