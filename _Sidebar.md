@@ -4,6 +4,8 @@
 1. [Quick Start (Scripts)](QuickStartScripts)
 1. [Server Side](ServerSideFeatures)
     1. [Features](ServerSideFeatures)
+    1. [Deploy]()
+        1. [Nginx](DeployByNginx)
     1. [BIZ](BIZ)
     1. [ISLB](ISLB)
     1. [SFU](SFU)
