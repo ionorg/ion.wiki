@@ -10,7 +10,7 @@
     1. [ISLB]
     1. [SFU]
     1. [AVP]
-    1. [LoadTool](https://github.com/pion/ion-load-tool)
+    1. [Load-Tool](https://github.com/pion/ion-load-tool)
 1. Client Side
     1. [Features](ClientSideFeatures)
     1. [SDK-JS](https://github.com/pion/ion-sdk-js)
