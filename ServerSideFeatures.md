@@ -23,7 +23,7 @@
         - [x] Nack
         - [x] PLI
         - [x] Lite-REMB
-        - [x] Transport-CC - *WIP*
+        - [x] Transport-CC - *experiment*
     - [x] Transport
       - [x] WebRTCTransport
       - [x] RTPTransport (over KCP)
