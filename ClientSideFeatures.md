@@ -15,12 +15,26 @@
 </details>
 
 ## Endpoint to Endpoint Compatibility
-* this means: any endpoint can see each other
-* for example: iOS<--->Chrome
+### Browser to Browser
 
-| Codec | Android | iOS | Chrome | Firefox |
-| :-------------: | :-------------:| :-----: | :-----: | :-----: |
-| H264+OPUS | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
-| VP8+OPUS | [WIP] | :heavy_check_mark: | :heavy_check_mark: | [WIP] |
-| VP9+OPUS | [WIP] | [WIP] | [WIP] | [WIP] |
+| Codec | chrome<=>chrome | chrome<=>firefox | firefox<=>firefox |
+| :---: | :---:| :----: | :----: |
+| H264| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| VP8| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| VP9| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
+### Browser to Mobile
+
+| Codec | chrome<=>ios | firefox<=>ios |chrome<=>android | firefox<=>android |
+| :---: | :-----: | :-----: | :-----: | :-----: |
+| H264 | :heavy_check_mark: | :heavy_check_mark:|
+| VP8| :heavy_check_mark: | :heavy_check_mark: |
+| VP9| :x:                | :x:                |
+
+### Mobile to Mobile
+
+| Codec | ios<=>ios | ios<=>android | android<=>android |
+| :---: | :-----: | :-----: | :-----: |
+| H264 | 
+| VP8|
+| VP9|
