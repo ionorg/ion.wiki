@@ -9,7 +9,7 @@
   - [x] PC Web
     - [x] JS SDK
       - [x] Chrome 
-      - [ ] Firefox
+      - [x] Firefox
     - [x] Flutter SDK
 
 </details>
