@@ -45,3 +45,14 @@ Ensure the following ports are exposed or forwarded.
 Head over to [Ion Web App](https://github.com/pion/ion-app-web) to bring up the front end.
 
 The web app repo also contains examples of exposing the ion biz websocket via reverse proxy with automatic SSL.
+
+
+
+
+### Advanced Config
+Using the ion-web-app is the best supported method for out of the box ssl.
+
+However if you are using with a custom frontend or need biz to provide ssl 
+- enable the cert config in `configs/docker/biz.toml`
+- Add your certs in `configs/certs`
+ 
